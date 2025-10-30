@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 import sys
+import math
 def circumference (radius):
-     return 2.0 * 3.14 * radius
+    return 2.0 * math.pi * radius
 def area (radius):
-    return 3.14 * radius * radius
+    return math.pi * radius * radius
+
 
 
 if __name__ == "__main__":
